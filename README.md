@@ -98,3 +98,16 @@ Report bugs or suggest improvements through GitHub Issues.
 ---
 
 Free. Private. Built for the Community.
+## 📸 Screenshots
+
+| English Interface | Arabic Interface |
+|:---:|:---:|
+| ![English](01-home-dark-en.png) | ![Arabic](02-home-dark-ar.png) |
+
+| Favorites Library | Game Options |
+|:---:|:---:|
+| ![Library](03-favorites-library-dark.png) | ![Options](04-game-options-dark.png) |
+
+| Theme Selection | Light Mode |
+|:---:|:---:|
+| ![Themes](05-theme-picker-dark.png) | ![Light Mode](06-home-light-en.png) |
