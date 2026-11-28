@@ -7,6 +7,7 @@ A free retro gaming emulator designed specifically for Android TV and Google TV.
 ![Android](https://img.shields.io/badge/Android-8.0%2B-green)
 ![Architecture](https://img.shields.io/badge/Architecture-ARM32%20%7C%20ARM64-purple)
 ![Price](https://img.shields.io/badge/Price-Free-brightgreen)
+[![Support the Project](https://img.shields.io/badge/Support%20the%20Project-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/mrkaiale)
 
 ## 🌐 Official Website
 
